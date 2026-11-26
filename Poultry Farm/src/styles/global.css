@@ -1,0 +1,495 @@
+/* AvianPulse IoT - Cybercore & Paper Texture with Luxury Branding (Aurine & DS quilter) */
+/* Palette: Background #faeee7 | Headline & Stroke #33272a | Paragraph #594a4e */
+/* Highlight/Button #ff8ba7 | Main #fffffe | Secondary #ffc6c7 | Tertiary #c3f0ca */
+/* Accent: Mulled Berry #5c2438 | Petal Beige #f2dfd5 */
+
+/* ========================================================
+   AUTHENTIC TACTILE PAPER TEXTURE & NATURAL WINDOW SCROLLING
+   ======================================================== */
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto !important;
+  scroll-behavior: smooth;
+  scrollbar-color: #33272a #faeee7;
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #faeee7;
+  /* Authentic organic tactile paper texture + Cybercore engineering millimeter dot grid */
+  background-image: 
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperFiberNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.2  0 0 0 0 0.15  0 0 0 0 0.16  0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperFiberNoise)'/%3E%3C/svg%3E"),
+    radial-gradient(circle, rgba(51, 39, 42, 0.08) 1.2px, transparent 1.2px),
+    radial-gradient(at 95% 5%, rgba(255, 139, 167, 0.16) 0px, transparent 42%),
+    radial-gradient(at 5% 95%, rgba(195, 240, 202, 0.22) 0px, transparent 48%),
+    radial-gradient(at 50% 50%, rgba(242, 223, 213, 0.45) 0px, transparent 65%);
+  background-attachment: fixed;
+  background-size: 200px 200px, 24px 24px, cover, cover, cover;
+  color: #33272a;
+}
+
+/* ========================================================
+   CYBERCORE TACTILE CORNER BRACKETS & BLUEPRINT MOTIFS
+   ======================================================== */
+.cyber-corners {
+  position: relative;
+}
+.cyber-corners::before,
+.cyber-corners::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  pointer-events: none;
+  z-index: 10;
+}
+.cyber-corners::before {
+  top: 4px;
+  left: 4px;
+  border-top: 2px solid #5c2438;
+  border-left: 2px solid #5c2438;
+}
+.cyber-corners::after {
+  bottom: 4px;
+  right: 4px;
+  border-bottom: 2px solid #5c2438;
+  border-right: 2px solid #5c2438;
+}
+
+/* Glassmorphic Paper Cyber Cards */
+.cyber-card-glass {
+  background: rgba(255, 255, 254, 0.90) !important;
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  border: 2px solid #33272a !important;
+  border-radius: 16px;
+  box-shadow: 4px 4px 0px #33272a;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+.cyber-card-glass:hover {
+  transform: translateY(-2px);
+  box-shadow: 5px 6px 0px #33272a;
+}
+
+/* Floating Cyber HUD Sidebar */
+.cyber-floating-hud {
+  background: rgba(255, 255, 254, 0.96) !important;
+  backdrop-filter: blur(16px) saturate(190%);
+  -webkit-backdrop-filter: blur(16px) saturate(190%);
+  border: 2px solid #33272a !important;
+  border-radius: 20px;
+  box-shadow: 8px 8px 0px #33272a;
+}
+
+/* ========================================================
+   TYPOGRAPHY HIERARCHY: AURINE (LUXURY) & DS QUILTER (CYBER)
+   ======================================================== */
+.font-aurine {
+  font-family: 'Aurine', 'Playfair Display', 'Cormorant Garamond', Georgia, serif !important;
+  letter-spacing: -0.02em;
+}
+
+.font-ds-quilter {
+  font-family: 'DS quilter', 'DS-quilter', 'Syne', 'Space Grotesk', sans-serif !important;
+  letter-spacing: -0.01em;
+}
+
+.font-telemetry-num, .font-mono {
+  font-family: 'Space Mono', 'JetBrains Mono', monospace !important;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+p, .font-body-md, .font-body-sm {
+  color: #594a4e;
+}
+
+/* ========================================================
+   CYBERCORE CARDS & CONTAINERS (SPACIOUS LUXURY PAPER)
+   ======================================================== */
+.cyber-card {
+  background: #fffffe !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 14px;
+  box-shadow: 3px 3px 0px #33272a;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.cyber-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 5px 0px #33272a;
+}
+
+.cyber-box-paper {
+  background: #faeee7 !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 10px;
+}
+
+.cyber-box-petal {
+  background: #f2dfd5 !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 10px;
+}
+
+.cyber-box-blush {
+  background: #ffc6c7 !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 10px;
+}
+
+.cyber-box-mint {
+  background: #c3f0ca !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 10px;
+}
+
+/* ========================================================
+   CYBERCORE TACTILE BUTTONS (MATCHING SCREENSHOT)
+   ======================================================== */
+/* Primary Action Button: #ff8ba7 Coral Pink + #33272a Ink */
+.cyber-btn-pink {
+  background: #ff8ba7 !important;
+  color: #33272a !important;
+  border: 2px solid #33272a !important;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0px #33272a;
+  font-family: 'DS quilter', 'Space Grotesk', sans-serif !important;
+  font-weight: 700 !important;
+  transition: all 0.12s ease-in-out;
+  cursor: pointer;
+}
+
+.cyber-btn-pink:hover {
+  background: #ffa1b8 !important;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #33272a;
+}
+
+.cyber-btn-pink:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #33272a;
+}
+
+/* Secondary Button: Crisp White Paper + #33272a Ink */
+.cyber-btn-white {
+  background: #fffffe !important;
+  color: #33272a !important;
+  border: 2px solid #33272a !important;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0px #33272a;
+  font-family: 'DS quilter', 'Space Grotesk', sans-serif !important;
+  font-weight: 700 !important;
+  transition: all 0.12s ease-in-out;
+  cursor: pointer;
+}
+
+.cyber-btn-white:hover {
+  background: #f2dfd5 !important;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #33272a;
+}
+
+.cyber-btn-white:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #33272a;
+}
+
+/* Cyber Mint Button */
+.cyber-btn-mint {
+  background: #c3f0ca !important;
+  color: #33272a !important;
+  border: 2px solid #33272a !important;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0px #33272a;
+  font-family: 'DS quilter', 'Space Grotesk', sans-serif !important;
+  font-weight: 700 !important;
+  transition: all 0.12s ease-in-out;
+  cursor: pointer;
+}
+
+.cyber-btn-mint:hover {
+  background: #d4f7da !important;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #33272a;
+}
+
+.cyber-btn-mint:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #33272a;
+}
+
+/* Mulled Berry Button */
+.cyber-btn-berry {
+  background: #5c2438 !important;
+  color: #fffffe !important;
+  border: 2px solid #33272a !important;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0px #33272a;
+  font-family: 'DS quilter', 'Space Grotesk', sans-serif !important;
+  font-weight: 700 !important;
+  transition: all 0.12s ease-in-out;
+  cursor: pointer;
+}
+
+.cyber-btn-berry:hover {
+  background: #6d2c43 !important;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #33272a;
+}
+
+.cyber-btn-berry:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #33272a;
+}
+
+/* ========================================================
+   CYBERCORE HUD BADGES & INDICATORS
+   ======================================================== */
+.cyber-badge-pink {
+  background: #ff8ba7 !important;
+  color: #33272a !important;
+  border: 1.5px solid #33272a !important;
+  box-shadow: 2px 2px 0px #33272a;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+}
+
+.cyber-badge-mint {
+  background: #c3f0ca !important;
+  color: #33272a !important;
+  border: 1.5px solid #33272a !important;
+  box-shadow: 2px 2px 0px #33272a;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+}
+
+.cyber-badge-blush {
+  background: #ffc6c7 !important;
+  color: #33272a !important;
+  border: 1.5px solid #33272a !important;
+  box-shadow: 2px 2px 0px #33272a;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+}
+
+.cyber-badge-berry {
+  background: #5c2438 !important;
+  color: #fffffe !important;
+  border: 1.5px solid #33272a !important;
+  box-shadow: 2px 2px 0px #33272a;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+}
+
+/* Cybercore Status Indicator Dot */
+.cyber-dot-mint {
+  background-color: #c3f0ca;
+  border: 1.5px solid #33272a;
+  box-shadow: 0 0 6px rgba(195, 240, 202, 0.8);
+}
+
+.cyber-dot-pink {
+  background-color: #ff8ba7;
+  border: 1.5px solid #33272a;
+  box-shadow: 0 0 6px rgba(255, 139, 167, 0.8);
+}
+
+/* Cyber Progress Gauge */
+.cyber-gauge-track, .gauge-track-3d {
+  background: #f2dfd5 !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 9999px !important;
+  box-shadow: inset 1px 1px 0px rgba(51, 39, 42, 0.2) !important;
+}
+
+.cyber-gauge-fill-pink, .gauge-fill-burgundy {
+  background: #ff8ba7 !important;
+  border-right: 1.5px solid #33272a !important;
+  border-radius: 9999px !important;
+}
+
+.cyber-gauge-fill-mint {
+  background: #c3f0ca !important;
+  border-right: 1.5px solid #33272a !important;
+  border-radius: 9999px !important;
+}
+
+/* ========================================================
+   UNIVERSAL CYBERCORE & PAPER TEXTURE BRIDGES
+   Ensures 100% cohesion across all 7 pages & modals
+   ======================================================== */
+.glass-card, .card-3d {
+  background: #fffffe !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 14px !important;
+  box-shadow: 3px 3px 0px #33272a !important;
+  color: #33272a !important;
+}
+
+.glass-card:hover, .card-3d:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 5px 0px #33272a !important;
+}
+
+.bg-surface-container-lowest {
+  background-color: #fffffe !important;
+}
+
+.glass-box-mocha, .glass-panel {
+  background: #faeee7 !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 10px;
+}
+
+/* Primary Action Buttons across all components */
+.btn-3d-burgundy, .bg-primary-container:not(.alert-item-card) {
+  background: #ff8ba7 !important;
+  color: #33272a !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 10px !important;
+  box-shadow: 3px 3px 0px #33272a !important;
+  font-family: 'DS quilter', 'Space Grotesk', sans-serif !important;
+  font-weight: 700 !important;
+  transition: all 0.12s ease-in-out !important;
+  cursor: pointer !important;
+}
+
+.btn-3d-burgundy:hover, .bg-primary-container:not(.alert-item-card):hover {
+  background: #ffa1b8 !important;
+  transform: translateY(-1px);
+  box-shadow: 4px 4px 0px #33272a !important;
+}
+
+.btn-3d-burgundy:active, .bg-primary-container:not(.alert-item-card):active {
+  transform: translateY(1px);
+  box-shadow: 1px 1px 0px #33272a !important;
+}
+
+/* Secondary & Tactile Glass Buttons */
+.btn-3d-glass {
+  background: #fffffe !important;
+  color: #33272a !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 10px !important;
+  box-shadow: 2px 2px 0px #33272a !important;
+  font-family: 'DS quilter', 'Space Grotesk', sans-serif !important;
+  font-weight: 700 !important;
+  transition: all 0.12s ease-in-out !important;
+  cursor: pointer !important;
+}
+
+.btn-3d-glass:hover {
+  background: #f2dfd5 !important;
+  transform: translateY(-1px);
+  box-shadow: 3px 3px 0px #33272a !important;
+}
+
+.btn-3d-glass:active {
+  transform: translateY(1px);
+  box-shadow: 1px 1px 0px #33272a !important;
+}
+
+/* Badges */
+.badge-3d-mocha {
+  background: #ffc6c7 !important;
+  color: #33272a !important;
+  border: 1.5px solid #33272a !important;
+  box-shadow: 2px 2px 0px #33272a !important;
+  font-family: 'Space Mono', monospace !important;
+  font-weight: 700 !important;
+}
+
+.badge-3d-burgundy {
+  background: #ff8ba7 !important;
+  color: #33272a !important;
+  border: 1.5px solid #33272a !important;
+  box-shadow: 2px 2px 0px #33272a !important;
+  font-family: 'Space Mono', monospace !important;
+  font-weight: 700 !important;
+}
+
+/* Text Colors */
+.text-burgundy, .text-burgundy-dark, .text-primary {
+  color: #33272a !important;
+}
+
+.text-cosmic-dark, .text-on-surface-variant {
+  color: #594a4e !important;
+}
+
+.text-secondary {
+  color: #5c2438 !important;
+}
+
+/* Spacious, Luxury Form Elements */
+input[type="text"], input[type="number"], select, textarea {
+  background-color: #fffffe !important;
+  color: #33272a !important;
+  border: 1.5px solid #33272a !important;
+  border-radius: 8px !important;
+  box-shadow: 2px 2px 0px #33272a !important;
+  padding: 8px 12px !important;
+  font-size: 13.5px !important;
+  line-height: 1.4 !important;
+  transition: all 0.15s ease-in-out !important;
+}
+
+input[type="text"]:focus, input[type="number"]:focus, select:focus, textarea:focus {
+  outline: none !important;
+  border-color: #5c2438 !important;
+  box-shadow: 3px 3px 0px #ff8ba7 !important;
+}
+
+input[type="text"]:focus, input[type="number"]:focus, select:focus, textarea:focus {
+  outline: none !important;
+  border-color: #ff8ba7 !important;
+  box-shadow: 3px 3px 0px #33272a !important;
+}
+
+/* Highly visible universal Cybercore tactile scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #faeee7;
+  border-left: 2px solid #33272a;
+}
+::-webkit-scrollbar-thumb {
+  background: #33272a;
+  border: 2px solid #faeee7;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff8ba7;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #faeee7;
+  border-left: 1.5px solid #33272a;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #33272a;
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #ff8ba7;
+}
+

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="web_dashboard" name="shell-type"/>
+  <title>AvianPulse IoT — Smart Poultry Farm Monitoring with AI Disease Alerts</title>
+  <meta name="description" content="Precision Avian Agritech dashboard featuring Cybercore & Luxury Branding design with real-time poultry microclimate telemetry." />
+  
+  <!-- Material Symbols & Luxury + Cybercore Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <!-- Luxury Branding Typography: Cormorant Garamond & Playfair Display (Aurine Stack) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600;1,700&display=swap" rel="stylesheet"/>
+  <!-- Cybercore Headings: Syne & Space Grotesk (DS quilter Stack) -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <!-- Body & Telemetry: Plus Jakarta Sans & Space Mono -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+  
+  <style>
+    /* Local font declarations for Aurine and DS quilter */
+    @font-face {
+      font-family: 'Aurine';
+      src: local('Aurine'), local('Aurine-Regular'), local('Aurine Display');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'DS quilter';
+      src: local('DS quilter'), local('DS-quilter'), local('DSQuilter'), local('DS Quilter');
+      font-display: swap;
+    }
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      overflow-y: auto !important;
+      scrollbar-color: #33272a #faeee7;
+      scrollbar-width: thin;
+    }
+    body {
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    /* Highly visible tactile Cybercore Scrollbar */
+    ::-webkit-scrollbar {
+      width: 14px;
+      height: 14px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #faeee7;
+      border-left: 2px solid #33272a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #33272a;
+      border: 3px solid #faeee7;
+      border-radius: 8px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #ff8ba7;
+    }
+  </style>
+
+  <!-- Tailwind CSS Engine with Cybercore & Paper Texture Palette -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            // User Screenshot Palette
+            "bg-paper": "#faeee7",
+            "background": "#faeee7",
+            "headline": "#33272a",
+            "paragraph": "#594a4e",
+            "button": "#ff8ba7",
+            "button-text": "#33272a",
+            "stroke": "#33272a",
+            "main": "#fffffe",
+            "highlight": "#ff8ba7",
+            "secondary-pink": "#ffc6c7",
+            "tertiary-mint": "#c3f0ca",
+
+            // Requested Additions
+            "mulled-berry": "#5c2438",
+            "petal-beige": "#f2dfd5",
+
+            // Semantic mappings for existing components
+            "primary": "#33272a",             // Headline / Stroke ink
+            "primary-container": "#5c2438",   // Mulled Berry
+            "on-primary": "#fffffe",
+            "on-primary-container": "#ffc6c7",
+            
+            "secondary": "#ff8ba7",           // Button highlight pink
+            "secondary-container": "#ffc6c7", // Blush secondary
+            "on-secondary": "#33272a",
+            "on-secondary-container": "#33272a",
+
+            "tertiary": "#c3f0ca",            // Tertiary mint
+            "tertiary-container": "#c3f0ca",
+            "on-tertiary-container": "#1d3d23",
+            "tertiary-fixed": "#c3f0ca",
+            "tertiary-fixed-dim": "#a2e4ac",
+
+            "surface": "#fffffe",             // Main crisp paper card
+            "surface-bright": "#fffffe",
+            "surface-container-lowest": "#fffffe",
+            "surface-container-low": "#faeee7",
+            "surface-container": "#f2dfd5",   // Petal beige
+            "surface-container-high": "#ebd7cd",
+            "surface-container-highest": "#e2c9be",
+
+            "on-surface": "#33272a",          // Headline color
+            "on-surface-variant": "#594a4e",  // Paragraph color
+            "on-background": "#33272a",
+            "outline": "#33272a",             // Stroke ink line
+            "outline-variant": "rgba(51, 39, 42, 0.3)",
+
+            "error": "#d93845",
+            "error-container": "#ffd5d8",
+            "on-error": "#fffffe",
+            "on-error-container": "#4a1216"
+          },
+          boxShadow: {
+            "cyber": "4px 4px 0px #33272a",
+            "cyber-sm": "2px 2px 0px #33272a",
+            "cyber-lg": "6px 6px 0px #33272a",
+            "cyber-hover": "6px 6px 0px #33272a",
+            "cyber-pink": "4px 4px 0px #ff8ba7",
+            "cyber-mint": "4px 4px 0px #c3f0ca",
+            "cyber-inner": "inset 2px 2px 0px rgba(51, 39, 42, 0.12)"
+          },
+          borderRadius: {
+            "DEFAULT": "0.375rem",
+            "lg": "0.625rem",
+            "xl": "1rem",
+            "2xl": "1.25rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "space-xs": "0.5rem",    // 8px
+            "space-sm": "0.875rem",  // 14px
+            "space-md": "1.5rem",    // 24px
+            "space-lg": "2rem",      // 32px
+            "space-xl": "3rem",      // 48px
+            "gutter": "1.5rem",
+            "gutter-sm": "1rem",
+            "gutter-lg": "2rem",
+            "margin": "2.5rem",
+            "margin-mobile": "1rem"
+          },
+          fontFamily: {
+            "aurine": ["Aurine", "Playfair Display", "Cormorant Garamond", "serif"],
+            "ds-quilter": ["DS quilter", "DS-quilter", "Syne", "Space Grotesk", "sans-serif"],
+            "headline-lg": ["Aurine", "Playfair Display", "Cormorant Garamond", "serif"],
+            "headline-md": ["DS quilter", "Syne", "Space Grotesk", "sans-serif"],
+            "headline-sm": ["DS quilter", "Syne", "Space Grotesk", "sans-serif"],
+            "headline-xl": ["Aurine", "Playfair Display", "Cormorant Garamond", "serif"],
+            "body-sm": ["Plus Jakarta Sans", "Inter", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Inter", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Inter", "sans-serif"],
+            "label-sm": ["Space Mono", "JetBrains Mono", "monospace"],
+            "label-md": ["DS quilter", "Space Grotesk", "sans-serif"],
+            "label-lg": ["DS quilter", "Space Grotesk", "sans-serif"],
+            "telemetry-num": ["Space Mono", "JetBrains Mono", "monospace"],
+            "mono": ["Space Mono", "JetBrains Mono", "monospace"],
+            "sans": ["Plus Jakarta Sans", "Inter", "sans-serif"]
+          },
+          fontSize: {
+            "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "telemetry-num": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-xl": ["42px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+            "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="./src/styles/global.css" />
+</head>
+<body class="bg-background font-body-md text-body-md text-on-surface antialiased">
+  <div id="app" class="min-h-screen flex"></div>
+
+  <!-- Interactive Modal Container -->
+  <div id="modal-root"></div>
+
+  <!-- Interactive Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Main Application Script Entry Point -->
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

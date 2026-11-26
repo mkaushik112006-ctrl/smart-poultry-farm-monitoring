@@ -1,0 +1,15 @@
+{
+  "name": "smart-poultry-farm-monitoring",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test_pages.mjs && node test_distance_and_connection.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^0.1.1"
+  },
+  "description": "Smart Poultry Farm Monitoring with AI Disease Alerts - B.Tech Engineering Clinics Prototype"
+}

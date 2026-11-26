@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary": "#ffffff", "error": "#ba1a1a", "tertiary": "#402700", "tertiary-fixed-dim": "#ffb957", "inverse-on-surface": "#e2f6e6", "surface-bright": "#ebfeef", "primary-container": "#174b32", "on-error": "#ffffff", "on-secondary-fixed": "#00210f", "surface-container-low": "#e5f8e9", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#88d7a1", "on-primary-container": "#86ba9a", "surface-tint": "#36684d", "primary": "#00341e", "on-secondary-fixed-variant": "#00522c", "inverse-primary": "#9dd3b1", "secondary-container": "#a1f1b9", "on-error-container": "#93000a", "tertiary-container": "#5d3b00", "surface-container-high": "#daedde", "on-primary-fixed": "#002112", "outline": "#717972", "primary-fixed": "#b8efcc", "surface-container-highest": "#d4e7d8", "on-primary-fixed-variant": "#1d5036", "primary-fixed-dim": "#9dd3b1", "error-container": "#ffdad6", "surface-container": "#e0f3e3", "on-tertiary-container": "#e7a139", "secondary": "#196c40", "secondary-fixed": "#a4f4bc", "surface": "#ebfeef", "background": "#ebfeef", "outline-variant": "#c0c9c1", "on-secondary-container": "#1f7044", "on-tertiary-fixed": "#2a1800", "on-surface": "#0f1f16", "on-surface-variant": "#414943", "surface-container-lowest": "#ffffff", "surface-dim": "#ccdfd0", "on-tertiary-fixed-variant": "#643f00", "inverse-surface": "#24342a", "on-secondary": "#ffffff", "on-background": "#0f1f16", "surface-variant": "#d4e7d8", "tertiary-fixed": "#ffddb5" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "gutter": "1.25rem", "margin": "2rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin-mobile": "1rem", "gutter-sm": "0.75rem", "gutter-lg": "1.5rem", "space-md": "1rem", "space-xl": "2.25rem" }, "fontFamily": { "headline-lg": ["Inter"], "telemetry-num": ["Inter"], "headline-sm": ["Inter"], "body-sm": ["Inter"], "body-lg": ["Inter"], "headline-md": ["Inter"], "headline-lg-mobile": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"], "label-md": ["Inter"], "headline-xl-mobile": ["Inter"], "label-lg": ["Inter"] }, "fontSize": { "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "telemetry-num": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-sm": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg-mobile": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }] } } } };</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 overflow-y-auto"><div class="px-space-lg py-space-md bg-surface-container-low"><div class="flex items-center gap-space-sm"><img alt="AvianPulse IoT Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRPS9JlGDZlc13WvBD6hf374pQkN9gWHt34EN9OLDwdzaKT3-AcWcln_Vd5g6b-oIoR7a86EIYBEl4Zs_9M7_pLUgKQ6jme6MWZDdaqN8oLv795TvG-cWWnpdQN6QxTuZf8aBsG6YbmdE3l_phkXxKaMqhZv05r_Sf7TTXy4X1YzQ9SWTGkljK3JPFV5LDKX2CD7FgF0jrnroNts_CxXmjBcHU-1Sn583hZ9SPBcr4Vdc4VLJHzHxdTA"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">AvianPulse IoT</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">B.Tech Engineering Clinics</span></div></div></div><nav class="flex flex-col gap-space-xs px-space-md py-space-md" data-active-classes="bg-primary-container text-on-primary font-bold rounded-lg"><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-all bg-primary-container text-on-primary font-bold rounded-lg" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="live-monitoring" href="#"><span class="material-symbols-outlined text-[20px]">sensors</span><span>Live Monitoring</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="ai-risk-and-alerts" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">warning</span><span>AI Risk & Alerts</span></div><span class="px-space-xs py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">2</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="farm-management" href="#"><span class="material-symbols-outlined text-[20px]">warehouse</span><span>Farm Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="devices-and-sensors" href="#"><span class="material-symbols-outlined text-[20px]">hub</span><span>Devices & Sensors</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="system-architecture" href="#"><span class="material-symbols-outlined text-[20px]">schema</span><span>System Architecture</span></a></nav></div><div class="p-space-md m-space-md rounded-xl bg-surface-container-lowest shadow-[0_2px_8px_-2px_rgba(23,75,50,0.04),0_1px_3px_0_rgba(23,75,50,0.02)] flex flex-col gap-space-sm"><div class="flex items-center justify-between"><span class="font-label-md text-label-md text-on-surface font-semibold">ESP32 DevKit V1</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>SIM DEMO</span></div><div class="flex flex-col gap-1 text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center justify-between"><span>Wi-Fi Station</span><span class="text-on-surface font-medium">AP-Connected</span></div><div class="flex items-center justify-between"><span>Subnet</span><span class="text-on-surface-variant">Demo LAN</span></div></div><div class="pt-space-xs mt-space-xs flex items-center justify-between bg-surface-container-low p-space-sm rounded-lg"><span class="font-label-sm text-label-sm text-on-surface-variant">Demo Stream</span><span class="inline-flex items-center px-2 py-0.5 rounded font-label-sm text-label-sm bg-secondary-container text-on-secondary-container font-semibold">Active</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="h-16 w-full px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-[18px]">home</span><span>/</span><span class="text-on-surface font-semibold">GreenValley Farm - Shed 04 (Broiler Flock #12)</span><span class="material-symbols-outlined text-[18px]">expand_more</span></div></div><div class="hidden xl:flex items-center gap-space-xs px-space-md py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed shadow-sm"><span class="material-symbols-outlined text-[18px] text-tertiary-container">bolt</span><span class="font-label-sm text-label-sm font-semibold tracking-wide uppercase">Demo Data Active • Hardware Simulation</span></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-1 font-telemetry-num text-body-sm text-on-surface-variant bg-surface-container px-space-sm py-1 rounded"><span class="material-symbols-outlined text-[16px]">schedule</span><span>2025-05-18 14:32:08 UTC+5:30</span></div><button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">sync</span></button><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden 2xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Eng. Clinics Reviewer</span><span class="font-label-sm text-label-sm text-on-surface-variant">Researcher</span></div></div></div></div></header><main class="w-full pt-16 bg-background min-h-screen"><div class="flex flex-col w-full">
+<div class="p-space-lg flex flex-col gap-space-lg max-w-[1720px] mx-auto w-full">
+<!-- Top Action & Context Header -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+            Simulated Loop Active
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">NODE-ID: ESP32-DEV-SHED04-V1</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight mt-1">Poultry House Environmental Overview</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Continuous ambient telemetry and early environmental risk warnings for precision broiler flock governance.</p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Quick Selectors -->
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">roofing</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none">House Facility</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold leading-tight">Shed 04 - South Wing</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">egg_alt</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Cohort Status</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold leading-tight">Day 28 • 4,200 Broilers</span>
+</div>
+</div>
+<!-- Action CTA Buttons -->
+<div class="flex items-center gap-2 pl-space-xs">
+<button class="flex items-center gap-1.5 px-space-md h-[38px] rounded-lg bg-surface-container-lowest text-primary font-label-lg text-label-lg shadow-sm hover:bg-surface-container-high transition-all" id="simulateSpikeBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-tertiary">bolt</span>
+<span>Simulate Spike</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-md h-[38px] rounded-lg bg-surface-container-lowest text-primary font-label-lg text-label-lg shadow-sm hover:bg-surface-container-high transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Export CSV</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-md h-[38px] rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-primary-container transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+<span>Clinic Report</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Simulated Hardware Alert Banner -->
+<div class="p-space-md rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-start gap-space-md shadow-sm">
+<div class="p-2 rounded-lg bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">developer_board</span>
+</div>
+<div class="flex-1 flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-semibold tracking-tight">Notice: Simulated ESP32 Hardware Integration Loop</span>
+<span class="inline-flex px-2 py-0.5 rounded text-[10px] font-bold bg-tertiary-container text-on-tertiary-container tracking-wider">HARDWARE PROTOTYPE</span>
+</div>
+<p class="font-body-sm text-body-sm text-tertiary mt-0.5 max-w-4xl">
+            Physical ESP32 hardware UART/Wi-Fi transmission pipeline is currently running in a local simulated loop emulator for engineering demonstration. All telemetry variables shown reflect synthetic flock-environment mathematical models for university clinics evaluation.
+          </p>
+</div>
+<div class="flex items-center gap-2 self-start sm:self-center shrink-0">
+<span class="inline-flex items-center gap-1 text-[11px] font-mono font-semibold px-2.5 py-1 rounded-md bg-tertiary-container text-on-tertiary-container">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+            EMU_TICK: 5000ms
+          </span>
+</div>
+</div>
+</div>
+<!-- Primary Key Metric Cards (4 Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Card 1: Temperature DHT22 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Ambient Temperature</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-bold">DHT22</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Broiler Target: 24.0°C - 31.0°C</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-semibold tracking-wide">
+            DEMO DATA
+          </span>
+</div>
+<div class="my-space-md flex items-baseline justify-between">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-xl text-headline-xl text-primary font-bold font-telemetry-num" id="tempValueDisplay">30.0</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant">°C</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[16px]">arrow_drop_up</span>
+<span>+0.4°C / 30m</span>
+</div>
+</div>
+<!-- Gauge Bar & Micro Sparkline -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-[11px] font-mono text-on-surface-variant">
+<span>20°C Min</span>
+<span class="text-secondary font-semibold">Comfort Zone (24-31°C)</span>
+<span>36°C Max</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden relative">
+<div class="absolute left-[25%] right-[31.25%] h-full bg-secondary-container/60"></div>
+<div class="h-full bg-secondary rounded-full transition-all duration-700" style="width: 62.5%;"></div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-medium">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Nominal Comfort
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Pin GPIO4 • In-Spec</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Relative Humidity DHT22 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Relative Humidity</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-bold">DHT22</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Recommended: 50% - 70% RH</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-semibold tracking-wide">
+            DEMO DATA
+          </span>
+</div>
+<div class="my-space-md flex items-baseline justify-between">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-xl text-headline-xl text-primary font-bold font-telemetry-num" id="humidValueDisplay">65.0</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant">%</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>
+<span>-1.2% / 30m</span>
+</div>
+</div>
+<!-- Gauge Bar & Micro Sparkline -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-[11px] font-mono text-on-surface-variant">
+<span>30% Dry</span>
+<span class="text-secondary font-semibold">Optimal Band (50-70%)</span>
+<span>90% Wet</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden relative">
+<div class="absolute left-[33.3%] right-[33.3%] h-full bg-secondary-container/60"></div>
+<div class="h-full bg-primary-container rounded-full transition-all duration-700" style="width: 58.3%;"></div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-medium">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Optimal Moisture
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Pin GPIO4 • Signal Valid</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Water Tank & Feed Silo (HC-SR04) -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Shed Resources</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-bold">HC-SR04</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Acoustic Echo Distance Sensing</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-semibold tracking-wide">
+            DEMO DATA
+          </span>
+</div>
+<div class="my-space-md grid grid-cols-2 gap-space-sm">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-[11px]">
+<span class="font-semibold text-primary">Water Cistern</span>
+<span class="font-mono">28.5cm</span>
+</div>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-headline-md text-headline-md font-bold text-primary">75%</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">375L</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-secondary" style="width: 75%;"></div>
+</div>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-[11px]">
+<span class="font-semibold text-primary">Feed Hopper</span>
+<span class="font-mono">34.0cm</span>
+</div>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-headline-md text-headline-md font-bold text-primary">68%</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">510kg</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-tertiary-fixed-dim" style="width: 68%;"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-medium">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Adequate Reserve
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Trig: D5 / Echo: D18</span>
+</div>
+</div>
+<!-- Card 4: Farm Index & Microcontroller Status -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">EcoScore & Node Health</span>
+<span class="px-1.5 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-[10px] font-bold">EMU</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">ESP32 DevKit V1 Status</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-semibold tracking-wide">
+            DEMO DATA
+          </span>
+</div>
+<div class="my-space-md flex items-center justify-between">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">88</span>
+<span class="font-label-lg text-label-lg text-on-surface-variant">/ 100</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Overall Stable Index</span>
+</div>
+<div class="flex flex-col items-end gap-1.5">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container font-mono text-[11px]">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>LED: NORMAL (D2)</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-mono text-[11px]">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span>BUZZER: STANDBY (D19)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">115200 Baud • Wi-Fi ST</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-semibold">
+            Emulated Loop OK
+          </span>
+</div>
+</div>
+</div>
+<!-- Main Analytical Section (2 Columns: 60% Left, 40% Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left Column: 24-Hour Environmental Trends Chart & Consumption (7 Cols / approx 60%) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Interactive 24-Hour Trends Panel -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-md">
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-headline-md text-primary font-semibold tracking-tight">24-Hour Microclimate Telemetry</h3>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-semibold">DEMO STREAM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Simulated hourly dual-axis sensor records for Temperature vs Relative Humidity with comfort zone bounds.</p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg self-start sm:self-auto">
+<button class="px-2.5 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface">1H</button>
+<button class="px-2.5 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface">6H</button>
+<button class="px-2.5 py-1 rounded font-label-sm text-label-sm bg-primary text-on-primary font-semibold shadow-xs">24H</button>
+<button class="px-2.5 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface">7D</button>
+</div>
+</div>
+<!-- Chart Legend & Comfort Region Indicators -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm py-2 px-space-md rounded-lg bg-surface-container-low mb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-0.5 bg-primary rounded"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Temperature (°C)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-0.5 bg-secondary-fixed-dim border-b border-dashed border-secondary rounded"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Humidity (% RH)</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded bg-secondary-container/50"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Safe Thermal Comfort Target (24°C-31°C / 50-70% RH)</span>
+</div>
+</div>
+<!-- Dual Axis SVG Chart -->
+<div class="w-full relative h-[310px] select-none">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 760 280">
+<defs>
+<!-- Shaded Comfort Band Gradient -->
+<lineargradient id="comfortBandGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#a1f1b9" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#a1f1b9" stop-opacity="0.08"></stop>
+</lineargradient>
+<lineargradient id="tempAreaGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#00341e" stop-opacity="0.18"></stop>
+<stop offset="100%" stop-color="#00341e" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Grid Horizontal Lines -->
+<line stroke="#d4e7d8" stroke-dasharray="3 3" stroke-width="1" x1="45" x2="715" y1="30" y2="30"></line>
+<line stroke="#d4e7d8" stroke-dasharray="3 3" stroke-width="1" x1="45" x2="715" y1="85" y2="85"></line>
+<line stroke="#d4e7d8" stroke-dasharray="3 3" stroke-width="1" x1="45" x2="715" y1="140" y2="140"></line>
+<line stroke="#d4e7d8" stroke-dasharray="3 3" stroke-width="1" x1="45" x2="715" y1="195" y2="195"></line>
+<line stroke="#d4e7d8" stroke-width="1" x1="45" x2="715" y1="240" y2="240"></line>
+<!-- Safe Comfort Band Zone (Y: 60 to 180) -->
+<rect fill="url(#comfortBandGrad)" height="130" rx="4" width="670" x="45" y="70"></rect>
+<text fill="#196c40" font-family="Inter" font-size="10" font-weight="600" x="50" y="82">Broiler Comfort Envelope</text>
+<!-- Left Axis Labels (Temp: 15 to 40 C) -->
+<text fill="#717972" font-family="Inter" font-size="10" text-anchor="end" x="35" y="34">36°C</text>
+<text fill="#717972" font-family="Inter" font-size="10" text-anchor="end" x="35" y="89">31°C</text>
+<text fill="#717972" font-family="Inter" font-size="10" text-anchor="end" x="35" y="144">27°C</text>
+<text fill="#717972" font-family="Inter" font-size="10" text-anchor="end" x="35" y="199">23°C</text>
+<text fill="#717972" font-family="Inter" font-size="10" text-anchor="end" x="35" y="244">18°C</text>
+<!-- Right Axis Labels (RH: 30 to 90 %) -->
+<text fill="#717972" font-family="Inter" font-size="10" x="725" y="34">85%</text>
+<text fill="#717972" font-family="Inter" font-size="10" x="725" y="89">75%</text>
+<text fill="#717972" font-family="Inter" font-size="10" x="725" y="144">65%</text>
+<text fill="#717972" font-family="Inter" font-size="10" x="725" y="199">55%</text>
+<text fill="#717972" font-family="Inter" font-size="10" x="725" y="244">40%</text>
+<!-- Temperature Line Graph (Primary Dark Green) -->
+<path d="M 50 160 
+                       C 110 170, 160 150, 210 135 
+                       C 270 120, 320 100, 380 95 
+                       C 440 90, 500 110, 560 105 
+                       C 620 100, 670 96, 715 100" fill="none" stroke="#00341e" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Temp Area Fill -->
+<path d="M 50 160 
+                       C 110 170, 160 150, 210 135 
+                       C 270 120, 320 100, 380 95 
+                       C 440 90, 500 110, 560 105 
+                       C 620 100, 670 96, 715 100 
+                       L 715 240 L 50 240 Z" fill="url(#tempAreaGrad)"></path>
+<!-- Humidity Line Graph (Secondary Green Dashed) -->
+<path d="M 50 110 
+                       C 110 100, 160 120, 210 130 
+                       C 270 145, 320 160, 380 155 
+                       C 440 150, 500 138, 560 142 
+                       C 620 146, 670 140, 715 138" fill="none" stroke="#196c40" stroke-dasharray="4 3" stroke-linecap="round" stroke-width="2"></path>
+<!-- Data Points with hover circles -->
+<circle cx="210" cy="135" fill="#00341e" r="3.5" stroke="#ffffff" stroke-width="1.5"></circle>
+<circle cx="380" cy="95" fill="#00341e" r="3.5" stroke="#ffffff" stroke-width="1.5"></circle>
+<circle cx="560" cy="105" fill="#00341e" r="3.5" stroke="#ffffff" stroke-width="1.5"></circle>
+<circle class="animate-pulse" cx="715" cy="100" fill="#00341e" r="5" stroke="#ffffff" stroke-width="2"></circle>
+<circle cx="210" cy="130" fill="#196c40" r="3.5" stroke="#ffffff" stroke-width="1.5"></circle>
+<circle cx="380" cy="155" fill="#196c40" r="3.5" stroke="#ffffff" stroke-width="1.5"></circle>
+<circle cx="560" cy="142" fill="#196c40" r="3.5" stroke="#ffffff" stroke-width="1.5"></circle>
+<circle cx="715" cy="138" fill="#196c40" r="4.5" stroke="#ffffff" stroke-width="1.5"></circle>
+<!-- X-Axis Timestamps (24-Hour Markers) -->
+<text fill="#717972" font-family="Inter" font-size="10" x="50" y="260">14:00 (Yest)</text>
+<text fill="#717972" font-family="Inter" font-size="10" x="180" y="260">18:00</text>
+<text fill="#717972" font-family="Inter" font-size="10" x="310" y="260">22:00</text>
+<text fill="#717972" font-family="Inter" font-size="10" x="440" y="260">04:00</text>
+<text fill="#717972" font-family="Inter" font-size="10" x="570" y="260">09:00</text>
+<text fill="#00341e" font-family="Inter" font-size="10" font-weight="700" x="705" y="260">14:32 (Now)</text>
+</svg>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-surface-container-high/60 mt-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">info</span>
+              Sample resolution: 60s synthesized intervals, DHT22 single-bus polling
+            </span>
+<span class="font-label-sm text-label-sm text-primary font-mono font-medium">StdDev: ±0.3°C / ±1.1% RH</span>
+</div>
+</div>
+<!-- Resource Depletion & Water/Feed Rates Bar Module -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary font-semibold">Feed & Hydration Consumption Trajectory</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Volumetric calculations derived from simulated HC-SR04 sonic echo ping distances.</p>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-semibold">HC-SR04 SIM</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Water Tank Echo Monitor -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-primary">Nipple Line Header Tank</span>
+<span class="font-label-sm text-label-sm text-secondary font-mono">375 L / 500 L</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-full bg-surface-container-highest rounded-full h-3 overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 75%;"></div>
+</div>
+<span class="font-telemetry-num text-body-md font-bold text-primary">75%</span>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant">
+<span>Echo: 1.66ms (28.5 cm)</span>
+<span>Burn rate: ~14.2 L/hr</span>
+</div>
+</div>
+<!-- Feed Silo Monitor -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-primary">South Silo Hopper (Pellet)</span>
+<span class="font-label-sm text-label-sm text-tertiary-container font-mono">510 kg / 750 kg</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-full bg-surface-container-highest rounded-full h-3 overflow-hidden">
+<div class="bg-tertiary-fixed-dim h-full rounded-full" style="width: 68%;"></div>
+</div>
+<span class="font-telemetry-num text-body-md font-bold text-primary">68%</span>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant">
+<span>Echo: 1.98ms (34.0 cm)</span>
+<span>Auger run: 8.5 min/hr</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: AI Disease Risk Assessment (5 Cols / approx 40%) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<!-- Research Disclaimer Header -->
+<div class="flex flex-col gap-1 pb-space-sm border-b border-surface-container-high/80">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-[10px] font-bold tracking-wider">
+                HEURISTIC PROTOTYPE • NON-DIAGNOSTIC
+              </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">MODEL v0.8.2-SIM</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-semibold tracking-tight mt-1">
+              Environmental Risk Indicators (Heuristic Prototype - Non-Diagnostic)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Synthetic thermal-humidity covariance matrix assessing micro-environmental stressors associated with poultry respiratory and enteric vulnerability.
+            </p>
+</div>
+<!-- Overall Risk Gauge Score -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold uppercase tracking-wider">Flock Vulnerability Index</span>
+<span class="font-headline-md text-headline-md font-bold text-secondary mt-0.5">Low Environmental Stress</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Safe metabolic range for Broiler Day 28</span>
+</div>
+<div class="flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-lowest shadow-sm min-w-[90px]">
+<span class="font-headline-xl text-headline-xl font-bold text-secondary font-telemetry-num leading-none">14</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant font-semibold mt-1">/ 100 RISK</span>
+</div>
+</div>
+<!-- Thermal-Humidity Stress Index Analysis (THI) -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-primary">Micro-climate Thermal Humidity Index (THI)</span>
+<span class="font-label-sm text-label-sm font-mono text-secondary font-bold">THI: 78.4 (Normal)</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 35%;"></div>
+<div class="bg-tertiary-fixed-dim h-full" style="width: 35%;"></div>
+<div class="bg-error h-full" style="width: 30%;"></div>
+</div>
+<div class="flex justify-between text-[10px] text-on-surface-variant font-mono">
+<span>Alert Threshold: >84</span>
+<span>Extreme Stress: >88</span>
+</div>
+</div>
+<!-- Heuristic Medical/Avian Context Note -->
+<div class="p-space-md rounded-lg bg-surface-container-high/40 text-on-surface flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-tertiary shrink-0 mt-0.5">stethoscope</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Veterinary Heuristic Rule-Base</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Sustained humidity >75% combined with temperature >32°C elevates the propensity for damp litter compaction, rapid ammonia volatilization, and respiratory tract irritation (coccidiosis pre-disposition). Current synthetic values (30.0°C / 65% RH) maintain favorable broiler lung ventilation.
+              </p>
+</div>
+</div>
+<!-- Preventive Action Checklist -->
+<div class="flex flex-col gap-2 pt-1">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Recommended Preventive Checks</span>
+<div class="flex items-start gap-2.5 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Ventilation Louver Clearance</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Exhaust tunnel fan stage 2 dampers operating at 60% cycle.</span>
+</div>
+</div>
+<div class="flex items-start gap-2.5 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Nipple Line Pressure Verification</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Line static head verified at 22 mbar; no puddle detection under row 3.</span>
+</div>
+</div>
+<div class="flex items-start gap-2.5 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Litter Friability Sampling</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Wood shaving moisture estimated below 25%; low fecal cake density.</span>
+</div>
+</div>
+</div>
+<div class="pt-space-xs">
+<a class="w-full flex items-center justify-center gap-2 py-2.5 rounded-lg bg-surface-container-high text-primary font-label-lg text-label-lg font-semibold hover:bg-surface-container-highest transition-colors" data-path="ai-risk-and-alerts" href="#">
+<span>View Full AI Risk Analysis Engine</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Activity & Simulated Hardware Diagnostics Panel -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg mb-space-lg">
+<!-- Live Simulated Telemetry Stream Table (8 Cols) -->
+<div class="lg:col-span-8 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-lg bg-surface-container-low text-primary">
+<span class="material-symbols-outlined text-[20px]">terminal</span>
+</span>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h4 class="font-headline-sm text-headline-sm font-semibold text-primary">Simulated Telemetry Ingestion Buffer</h4>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-[10px] font-semibold">DEMO DATA STREAM</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Last 5 synthetic UDP packets parsed via simulated ESP32 UART bridge</span>
+</div>
+</div>
+<a class="hidden sm:flex items-center gap-1 font-label-md text-label-md text-secondary font-semibold hover:underline" data-path="live-monitoring" href="#">
+<span>Open Live Stream</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+<!-- Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="text-on-surface-variant font-label-sm text-[11px] uppercase tracking-wider border-b border-surface-container-high">
+<th class="py-2.5 px-3">Packet ID</th>
+<th class="py-2.5 px-3">Timestamp (Local)</th>
+<th class="py-2.5 px-3">DHT22 Temp</th>
+<th class="py-2.5 px-3">DHT22 Humidity</th>
+<th class="py-2.5 px-3">HC-SR04 Echo</th>
+<th class="py-2.5 px-3">CRC-16 Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/60 font-mono text-[12px]" id="telemetryStreamRows">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-2.5 px-3 text-primary font-bold">#PKT-84920</td>
+<td class="py-2.5 px-3 text-on-surface-variant">14:32:05.112</td>
+<td class="py-2.5 px-3 text-on-surface">30.0 °C</td>
+<td class="py-2.5 px-3 text-on-surface">65.0 %</td>
+<td class="py-2.5 px-3 text-on-surface">28.5 cm</td>
+<td class="py-2.5 px-3">
+<span class="inline-flex items-center gap-1 text-[11px] text-secondary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 0x8E21 (OK)
+                  </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-2.5 px-3 text-primary font-bold">#PKT-84919</td>
+<td class="py-2.5 px-3 text-on-surface-variant">14:32:00.110</td>
+<td class="py-2.5 px-3 text-on-surface">30.0 °C</td>
+<td class="py-2.5 px-3 text-on-surface">65.1 %</td>
+<td class="py-2.5 px-3 text-on-surface">28.5 cm</td>
+<td class="py-2.5 px-3">
+<span class="inline-flex items-center gap-1 text-[11px] text-secondary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 0x4B3A (OK)
+                  </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-2.5 px-3 text-primary font-bold">#PKT-84918</td>
+<td class="py-2.5 px-3 text-on-surface-variant">14:31:55.098</td>
+<td class="py-2.5 px-3 text-on-surface">29.9 °C</td>
+<td class="py-2.5 px-3 text-on-surface">65.2 %</td>
+<td class="py-2.5 px-3 text-on-surface">28.6 cm</td>
+<td class="py-2.5 px-3">
+<span class="inline-flex items-center gap-1 text-[11px] text-secondary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 0x3F10 (OK)
+                  </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-2.5 px-3 text-primary font-bold">#PKT-84917</td>
+<td class="py-2.5 px-3 text-on-surface-variant">14:31:50.088</td>
+<td class="py-2.5 px-3 text-on-surface">29.9 °C</td>
+<td class="py-2.5 px-3 text-on-surface">65.3 %</td>
+<td class="py-2.5 px-3 text-on-surface">28.6 cm</td>
+<td class="py-2.5 px-3">
+<span class="inline-flex items-center gap-1 text-[11px] text-secondary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 0x91DC (OK)
+                  </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-2.5 px-3 text-primary font-bold">#PKT-84916</td>
+<td class="py-2.5 px-3 text-on-surface-variant">14:31:45.080</td>
+<td class="py-2.5 px-3 text-on-surface">29.8 °C</td>
+<td class="py-2.5 px-3 text-on-surface">65.2 %</td>
+<td class="py-2.5 px-3 text-on-surface">28.5 cm</td>
+<td class="py-2.5 px-3">
+<span class="inline-flex items-center gap-1 text-[11px] text-secondary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 0x11AB (OK)
+                  </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Recent System Log & Hardware Diagnostics (4 Cols) -->
+<div class="lg:col-span-4 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div>
+<div class="flex items-center justify-between pb-2 border-b border-surface-container-high">
+<span class="font-headline-sm text-headline-sm font-semibold text-primary">Firmware & Bus Events</span>
+<span class="font-mono text-[11px] text-on-surface-variant">CLINIC RUN</span>
+</div>
+<div class="flex flex-col gap-space-sm mt-space-md">
+<!-- Event 1 -->
+<div class="flex items-start gap-2.5 text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary mt-0.5">sensors</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">DHT22 Sampling Period Active</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Polling interval configured to 5000ms via FreeRTOS Task (Demo Loop).</span>
+<span class="font-mono text-[10px] text-on-surface-variant mt-0.5">14:30:00 UTC+5:30</span>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="flex items-start gap-2.5 text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5">check</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">HC-SR04 Tank Geometry Calibration</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Cylinder height 120cm, sensor offset 10cm. Liquid volume calibrated to 500L max.</span>
+<span class="font-mono text-[10px] text-on-surface-variant mt-0.5">14:15:22 UTC+5:30</span>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="flex items-start gap-2.5 text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container mt-0.5">memory</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">ESP32 DevKit V1 Emulation Online</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">UART0 at 115200 baud streaming synthetic frames for evaluation grading.</span>
+<span class="font-mono text-[10px] text-on-surface-variant mt-0.5">14:00:00 UTC+5:30</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-2">
+<a class="w-full flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-surface-container-low text-primary font-label-md text-label-md font-semibold hover:bg-surface-container transition-colors" data-path="devices-and-sensors" href="#">
+<span class="material-symbols-outlined text-[18px]">developer_board</span>
+<span>View Hardware Pins & Schematic</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Micro-interaction for Spike Simulation Button
+  document.getElementById('simulateSpikeBtn')?.addEventListener('click', function() {
+    const tempEl = document.getElementById('tempValueDisplay');
+    const humidEl = document.getElementById('humidValueDisplay');
+    const streamRows = document.getElementById('telemetryStreamRows');
+    
+    if (tempEl && humidEl) {
+      // Simulate momentary thermal elevation
+      const currentTemp = parseFloat(tempEl.innerText);
+      const newTemp = (currentTemp + 1.8).toFixed(1);
+      tempEl.innerText = newTemp;
+      tempEl.classList.add('text-error');
+
+      const currentHumid = parseFloat(humidEl.innerText);
+      const newHumid = (currentHumid + 4.2).toFixed(1);
+      humidEl.innerText = newHumid;
+
+      // Add a simulated packet at the top
+      if (streamRows) {
+        const now = new Date();
+        const timeStr = now.toTimeString().split(' ')[0] + '.' + String(now.getMilliseconds()).padStart(3, '0');
+        const randId = Math.floor(84921 + Math.random() * 50);
+        
+        const newRowHtml = `
+          <tr class="bg-error-container/30 transition-colors animate-pulse">
+            <td class="py-2.5 px-3 text-error font-bold">#PKT-${randId} (SPIKE)</td>
+            <td class="py-2.5 px-3 text-on-surface-variant">${timeStr}</td>
+            <td class="py-2.5 px-3 text-error font-bold">${newTemp} °C</td>
+            <td class="py-2.5 px-3 text-on-surface">${newHumid} %</td>
+            <td class="py-2.5 px-3 text-on-surface">28.4 cm</td>
+            <td class="py-2.5 px-3">
+              <span class="inline-flex items-center gap-1 text-[11px] text-tertiary-container font-semibold">
+                <span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span> SPIKE DEMO
+              </span>
+            </td>
+          </tr>
+        `;
+        streamRows.insertAdjacentHTML('afterbegin', newRowHtml);
+      }
+
+      setTimeout(() => {
+        tempEl.classList.remove('text-error');
+      }, 4000);
+    }
+  });
+</script></main></div></body></html>
